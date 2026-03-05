@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-[#F8FAFC] text-slate-900 antialiased;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden;
+  }
+  
+  .input-field {
+    @apply mt-1 block w-full rounded-lg border-slate-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 border p-2.5 transition-all text-sm outline-none;
+  }
+  
+  .btn-primary {
+    @apply bg-indigo-600 text-white px-5 py-2.5 rounded-lg hover:bg-indigo-700 active:scale-95 flex items-center justify-center gap-2 transition-all font-semibold text-sm disabled:opacity-50;
+  }
+
+  .table-container {
+    @apply w-full text-left border-collapse;
+  }
+  
+  .table-header {
+    @apply bg-slate-50 text-slate-500 text-xs font-bold uppercase tracking-wider px-6 py-4 border-b border-slate-200;
+  }
+  
+  .table-row {
+    @apply hover:bg-slate-50 transition-colors border-b border-slate-100 last:border-0;
+  }
+}
