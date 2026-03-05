@@ -62,4 +62,9 @@ npm run dev
 
 A aplicação estará disponível em: `http://localhost:5173`
 
+5. Caso ainda não possua o código do back-end, clone-o, e siga as instruções contidas no README.md
+```
+git clone https://github.com/Leonardo-Albano/finance-backend.git
+```
+
 Desenvolvido por Leonardo Albano | Bacharel em Ciência da Computação - Universidade Positivo
